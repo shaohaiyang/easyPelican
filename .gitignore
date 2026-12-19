@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+content/
+output/
+.publish-cache/
+.DS_Store
